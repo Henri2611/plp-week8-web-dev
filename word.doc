@@ -1,0 +1,23 @@
+HOSTING
+1.shared hosting - one server shared by multiple users 
+it very affordable but has performance issues due to  ltd resources 
+
+2.virtual private servers(VPS) - own a dedicated portion of a server in that the resources are configured for you 
+it is a bit exp but you have control of the resources 
+
+
+3.dedicated Hosting - rent the whole server, it is very expensive and also very powerful 
+
+4. cloud hosting - solution hosted across multiple servers in the 'cloud'
+can be configured to scale automatically 
+
+DEPLOYMENT 
+Moving your files from the local machine ro the hosting provider 
+
+1. Prepare your files
+2. choose a hosting provider
+3. Uploading your files - GitHub, file service 
+4. configuring your domain
+settle on a domain name service provider 
+TLD - Top Level Domain(org, com, cc, co, ke, sa, ng)
+
